@@ -49,8 +49,7 @@ int main() {
     std::cout << "Puzzle 1: " << steps << std::endl;
 
     // Puzzle 2
-    steps = command.length() * 6 - 5;
-    std::cout << "Puzzle 2: " << steps << std::endl;
+    std::cout << "Puzzle 2: " << command.length() * 6 - 5 << std::endl;
 
     return EXIT_SUCCESS;
 }
